@@ -9,3 +9,5 @@ I made a local hack to iocage such that it treated failure to unmount an already
 So far I've been unable to figure out why the `jail unmount` is failing while `zfs unmount` at the FreeNAS level continues to work.  
 
 At this point I determined that hardening `iocage stop` was more than a quick hack, and this fork resulted, which I expect to work on, unless my Poudriere errors magically clear up by another line of attack. 
+
+* [[a note on the iocage error handling model]]
