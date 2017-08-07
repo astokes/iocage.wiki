@@ -2,7 +2,7 @@ The Python iocage, in its first instance, seems to be using a procedural error m
 
 The preconditions for `iocage stop` seem to be that every action it wishes to take will complete without raising an exception.  
 
-The postcondition for `iocage stop` is that the preconditions were satisfied, and the jail is delivered into a coherent stopped state ''OR'' that the preconditions were not met, and the resulting jail state is undefined.  
+The postcondition for `iocage stop` is that the preconditions were satisfied, and the jail is delivered into a coherent stopped state _OR_ that the preconditions were not met, and the resulting jail state is undefined.  
 
 ## Robustness
 
