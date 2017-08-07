@@ -14,9 +14,9 @@ Middleware, such as iocage, is often unreasonably challenged to live up to this 
 
 However, even a program such as iocage has a few hard and fast concepts, such as 'stopped' and 'started' where Postel's law is appropriate.  In my view, `iocage stop` really should do everything conceivable to achieve a coherent 'stopped' state, even if the operations are unorthodox, such as invoking `zfs unmount` after `jail unmount` mysteriously fails.  
 
-The downside with strong Postel is that the unorthodox steps can end up confounding efforts to debug the underlying problem.  
-
 ## A semantic fork
+
+The downside with strong Postel is that the unorthodox steps can end up confounding efforts to debug the underlying problem.  
 
 My instinct here would be to rename the existing `iocage stop` as `iocage halt` (retaining the existing here's-the-exact-mess-you're-in-now fragile error handling), while rewriting `iocage stop` to have strong Postel semantics (likewise renaming `iocage start` to `iocage boot`). 
 
