@@ -24,7 +24,7 @@ My instinct here would be to rename the existing `iocage stop` as `iocage halt` 
 
 `iocage start`, if unable to fully start the jail, would attempt to clean up after itself by invoking `iocage stop`.  
 
-The postcondition for start/stop would then become: the jail is either in a coherent started or stopped state, ''OR'' the jail is muddled, and iocage knows of no way yet untried to move either forward or backwards towards coherence. 
+The postcondition for start/stop would then become: the jail is either in a coherent started or stopped state, _OR_ the jail is muddled, and iocage knows of no way yet untried to move either forward or backwards towards coherence. 
 
 ## Going all the way
 
